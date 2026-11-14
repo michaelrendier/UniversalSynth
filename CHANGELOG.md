@@ -8,6 +8,18 @@ reference; UniversalSynth makes it audible.
 
 ---
 
+## [lineage] 2026-11-14 — Primer, mirrored sources, wavetables
+
+### Added
+- `PRIMER.md` — one-page overview of where everything is, the sounds the maths suggests (with tags), and the development TODO.
+- `lineage/` — mirrors: the ValaQuenta sonification engine, the First-Age composer scripts, the First-Age MIDI files and Movement I WAV, and the deprecated SemanticWordEngine (historic word → zero hash).
+- `tools/make_wavetables.py` and `wavetables/` — eight Hermite single-cycle tables, a zeta-partials one-shot, and the Dickman envelope table.
+### Found (not changed)
+- In the mirrored engine, the `strange` pitch is D♯5, not F♯5; `phi_attractor` = 5/3 is not a close golden-ratio approximant.
+- No sequencer, piano-roll or envelope code existed anywhere in the repositories; none is claimed here.
+
+---
+
 ## [docs] 2026-11-14 — Canonical maths for players
 
 ### Added

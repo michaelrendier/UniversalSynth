@@ -6,6 +6,8 @@ synthesizer renders a wavetable. It is a personal project released under the
 GNU GPL v3 (see `LICENSE`); it is not an academic work and makes no
 publication claims.
 
+**Start here: [`PRIMER.md`](PRIMER.md)** (everything in one place, the sounds the maths suggests, and the development TODO).
+
 **Maths reference (2026-11-14).** `docs/CANONICAL_MATHS.md` restates the canonical maths for players, with six listings that run as written (zero-partials, Schumann tones, prime tones, the two splits of the sixteen voices, zero-divisor chords, the four-cycle). It makes no scientific claims.
 
 **Status (2026-11-13).** The repository holds the design (this README, `TODO.md`,

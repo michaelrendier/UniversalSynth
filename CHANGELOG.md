@@ -8,6 +8,19 @@ reference; UniversalSynth makes it audible.
 
 ---
 
+## [docs] 2026-11-14 — Canonical maths for players
+
+### Added
+- `docs/CANONICAL_MATHS.md` — names and letters, the Two Trees in musical terms, six runnable
+  recipes (zeta-zero partials, Schumann tones, prime tones, hands versus colours, zero-divisor
+  chords, the J_N four-cycle), the piano/melancholy explanation, and what is not yet built.
+### Changed
+- `README.md` — hands and colours separated (the left=Blue / right=Red labels withdrawn); handedness
+  section replaced by the settled statement; pointer to the new page.
+- No code was changed.
+
+---
+
 ## [v0.2.0] 2026-05-30 — TDI v3.0 Integration
 
 **Cross-referenced with PtolemyHolcus v3.0.0 — Tuning the TDI.**

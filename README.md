@@ -6,6 +6,8 @@ synthesizer renders a wavetable. It is a personal project released under the
 GNU GPL v3 (see `LICENSE`); it is not an academic work and makes no
 publication claims.
 
+**Maths reference (2026-11-14).** `docs/CANONICAL_MATHS.md` restates the canonical maths for players, with six listings that run as written (zero-partials, Schumann tones, prime tones, the two splits of the sixteen voices, zero-divisor chords, the four-cycle). It makes no scientific claims.
+
 **Status (2026-11-13).** The repository holds the design (this README, `TODO.md`,
 `CHANGELOG.md`); the executable wavetable code that exists today is the
 `sonification` engine of ValaQuenta (`ValaQuenta/modules/sonification`: exact
@@ -52,9 +54,14 @@ Every thought is a piano roll.
 The piano roll has 16 tracks — one per sedenion dimension.
 
 ```
-LEFT HAND  (e₀–e₇)   octonion sub-algebra   J_neg / Blue / constraint
-RIGHT HAND (e₈–e₁₅)  upper sedenion          J_pos / Red  / expansion / life
+LEFT HAND  (e₀–e₇)   the octonion half of the doubling
+RIGHT HAND (e₈–e₁₅)  the upper half
 ```
+
+The hands are the two halves of the Cayley–Dickson doubling. The Red/Blue **colours** are a different
+split (J_red = indices with bit 4 clear, {0,1,2,3,8,9,10,11}; J_blue = the rest), so a hand is not a
+colour: see `docs/CANONICAL_MATHS.md` §3.4. (The earlier labels "left = J_neg / Blue, right = J_pos /
+Red / life" are withdrawn.)
 
 Left hand = infalling witches hat. Right hand = escaping witches hat.
 Together = the standing wave of primes = the universe expanding through music.
@@ -137,7 +144,7 @@ The geometry placed them there.
 
 This is what UniversalSynth is for: making that geometry audible.
 
-> **Re-test, 2026-11-13: NOT REPRODUCED (recorded, not removed).** The two
+> **Re-test, 2026-11-13: not reproduced under the current Monad hash; explained 2026-11-14 (see `docs/CANONICAL_MATHS.md` §4: it reproduces in `SemanticWordEngine/hyperwebster.py`, where E is the word length and the zero index is a 360-bucket character-code hash).** The original note follows, recorded, not removed. The two
 > zeros quoted are real: γ₉₈ = 231.987235 and γ₁₉₄ = 387.222890
 > (`mpmath.zetazero`). But the current prime hash (`VAPMIP/monad.py`,
 > `_word_zero_idx`: Horner base 95 → next prime → π(p)) maps *piano* to index
@@ -177,22 +184,13 @@ The First-Age renderings are in `Ainulindale/AgeFirst/original_2026/ResearchPape
 `midi/` directory (Beethoven, Grieg, Tchaikovsky, Prokofiev, Mozart, Carmina Burana). They
 belong with this repository and are listed here until copied.
 
-## Open: handedness (left/right = Blue/Red)
+## Handedness (settled 2026-11-14 from the canonical maths)
 
-The table above puts e₀–e₇ on the left hand as J_neg/Blue and e₈–e₁₅ on the right as
-J_pos/Red, assigned by the ordinary chirality rule (the three-finger rule). The Ainulindale
-wiki and the J_red/J_blue record take J_red as the lower octonion e₀–e₇, so the two
-assignments disagree.
-
-**Author's statement (2026-11-13):** handedness is not the three-finger rule. It is the tilt of
-the real axis to the imaginary axis that the torus fields wrap around. The variance of that tilt
-produces an emergent *swap twist* through two precessions (a regular one and an epicyclic one),
-which builds in the cross and dot products and makes the Inside-Out Inversion its own operation;
-the swap is what separates the geometries from the content. The mathematics is documented in the
-repositories (probably `AbrikosovTree`; candidates are listed in `Ainulindale/wiki/133_canonical_maths.md`
-§7 item 6). Until that is confirmed and tested, this README's left/right assignment is a placeholder
-and is **not** authoritative. It will be settled when the canonical maths is updated, before
-anything is propagated here.
+Handedness is not the three-finger rule. It is the tilt of the real axis against the perfect imaginary
+axis that the torus fields wrap around; the variance of that tilt gives an emergent swap twist through
+two precessions (a regular and an epicyclic one). The canonical statement, its check against the zeta
+spiral and what is still not derived are in `docs/CANONICAL_MATHS.md` §3.4 and Ainulindalë wiki 133 §7
+item 6. The left/right colour assignment that stood here was a placeholder and is withdrawn (above).
 
 ## Correction recorded 2026-11-13: zero-divisor chords
 

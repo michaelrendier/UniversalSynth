@@ -1,5 +1,5 @@
 """
-ValaQuenta.modules.sonification.tools
+ValaQuenta.engines.statistics_and_signal.sonification.tools
 =====================================
 SonificationModule — registry contract.
 
@@ -35,7 +35,7 @@ class SonificationModule(EquationModule):
     Viewer renders waveform and plays via SonificationPanel. Standalone
     Ainulindale Synthesizer is a separate repo.
 
-    Registry module for ``sonification``: :meth:`formulary` lists the equations, :meth:`run` executes one, and :meth:`viewer_data` formats a result for a viewer. The mathematics lives in :mod:`ValaQuenta.modules.sonification.maths`.
+    Registry module for ``sonification``: :meth:`formulary` lists the equations, :meth:`run` executes one, and :meth:`viewer_data` formats a result for a viewer. The mathematics lives in :mod:`ValaQuenta.engines.statistics_and_signal.sonification.maths`.
     """
     @property
     def name(self): return 'sonification'

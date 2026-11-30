@@ -1,5 +1,5 @@
 """
-ValaQuenta.modules.sonification.maths
+ValaQuenta.engines.statistics_and_signal.sonification.maths
 =====================================
 Equation-derived audio. Every sound is a derivation.
 

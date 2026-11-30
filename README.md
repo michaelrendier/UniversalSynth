@@ -12,7 +12,7 @@ publication claims.
 
 **Status (2026-11-13).** The repository holds the design (this README, `TODO.md`,
 `CHANGELOG.md`); the executable wavetable code that exists today is the
-`sonification` engine of ValaQuenta (`ValaQuenta/modules/sonification`: exact
+`sonification` engine of ValaQuenta (`ValaQuenta/engines/statistics_and_signal/sonification`: exact
 just-intonation tones, quasi-particle rests, five wavetables), documented in
 `Ainulindale/wiki/08_sonification_engine.md`. Code written for this repository
 should reuse that engine's definitions rather than restate them.

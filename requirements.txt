@@ -1,0 +1,4 @@
+# UniversalSynth: what this repository's own code imports (tools/repo_venv.py, root environment versions)
+mpmath>=1.3  # tested 1.3.0
+nltk>=3.10  # tested 3.10.4
+numpy>=2.5  # tested 2.5.5
